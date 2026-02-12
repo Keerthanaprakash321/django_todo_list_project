@@ -1,0 +1,44 @@
+{% extends 'todo/base.html' %}
+
+{% block content %}
+
+<div class="container">
+
+<h2>My Lists</h2>
+
+<ul>
+{% for list in object_list %}
+
+    <li>
+        <strong>{{ list.name }}</strong>
+
+        <div class="actions">
+
+            <a class="btn btn-add"
+               href="{% url 'task-list' list.id %}">
+                Add Item
+            </a>
+
+            <form action="{% url 'list-delete' list.id %}"
+                  method="post">
+                {% csrf_token %}
+                <button type="submit"
+                        class="btn btn-delete">
+                    Delete
+                </button>
+            </form>
+
+        </div>
+    </li>
+
+{% endfor %}
+</ul>
+
+<a class="btn btn-add-list"
+   href="{% url 'list-create' %}">
+   + Add New List
+</a>
+
+</div>
+
+{% endblock %}

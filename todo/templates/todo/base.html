@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    background: #909088;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #a4a197 ;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(6, 6, 6, 0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #080808;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ddd;
+}
+
+.btn {
+    padding: 6px 12px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.btn-add {
+    background: #9BC264;
+    color: white;
+}
+
+.btn-delete {
+    background: #6b4742;
+    color: white;
+}
+
+.btn-back {
+    background: #639a9e;
+    color: white;
+}
+
+.btn-add-list {
+    display: inline-block;
+    margin-top: 15px;
+    background: #476a7a;
+    color: white;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+}
+</style>
+
+    <title>To Do App</title>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>To Do List Application</h1>
+    <hr>
+    {% block content %}{% endblock %}
+</div>
+
+</body>
+</html>
